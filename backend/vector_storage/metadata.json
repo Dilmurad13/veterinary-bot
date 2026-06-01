@@ -1,0 +1,263 @@
+[
+  {
+    "id": "cat_анкилостоматидозы_плотоядных",
+    "species": "cat",
+    "disease": "Анкилостоматидозы плотоядных",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "cat_астма_кошек_аллергическии_бронхит",
+    "species": "cat",
+    "disease": "Астма кошек, аллергический бронхит",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "cat_вирусныи_иммунодефицит_кошек",
+    "species": "cat",
+    "disease": "Вирусный иммунодефицит кошек",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "cat_зубнои_камень",
+    "species": "cat",
+    "disease": "Зубной камень",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "cat_инфекционныи_перитонит_кошек",
+    "species": "cat",
+    "disease": "Инфекционный перитонит кошек",
+    "has_description": true,
+    "has_symptoms": false,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "cat_описторхоз",
+    "species": "cat",
+    "disease": "Описторхоз",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "dog_акропахия",
+    "species": "dog",
+    "disease": "Акропахия",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "dog_анострия",
+    "species": "dog",
+    "disease": "Анострия",
+    "has_description": true,
+    "has_symptoms": false,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "dog_блохи",
+    "species": "dog",
+    "disease": "Блохи",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "dog_впадина_в_груднои_клетке",
+    "species": "dog",
+    "disease": "Впадина в грудной клетке",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "dog_глаукома",
+    "species": "dog",
+    "disease": "Глаукома",
+    "has_description": true,
+    "has_symptoms": false,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "dog_заворот_желудка",
+    "species": "dog",
+    "disease": "Заворот желудка",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "horse_везикулярныи_стоматит",
+    "species": "horse",
+    "disease": "Везикулярный стоматит",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "horse_грипп_лошадеи",
+    "species": "horse",
+    "disease": "Грипп лошадей",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": false,
+    "keywords": []
+  },
+  {
+    "id": "horse_залеживание_беременных",
+    "species": "horse",
+    "disease": "Залеживание беременных",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "horse_злокачественныи_раневои_газовыи_отек",
+    "species": "horse",
+    "disease": "Злокачественный раневой газовый отёк",
+    "has_description": true,
+    "has_symptoms": false,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "horse_леикоз",
+    "species": "horse",
+    "disease": "Лейкоз",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "horse_мыт",
+    "species": "horse",
+    "disease": "Мыт",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "horse_нутталлиоз_лошадеи",
+    "species": "horse",
+    "disease": "Нутталлиоз лошадей",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "horse_параскаридоз",
+    "species": "horse",
+    "disease": "Параскаридоз",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "horse_су_ауру",
+    "species": "horse",
+    "disease": "Су-ауру",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "bird_аскаридиозы",
+    "species": "bird",
+    "disease": "Аскаридиозы",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "bird_боррелиоз_птиц",
+    "species": "bird",
+    "disease": "Боррелиоз птиц",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "bird_гангулетеракидоз",
+    "species": "bird",
+    "disease": "Гангулетеракидоз",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "bird_желточныи_перитонит",
+    "species": "bird",
+    "disease": "Желточный перитонит",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "bird_криптоспоридиоз",
+    "species": "bird",
+    "disease": "Криптоспоридиоз",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": false,
+    "keywords": []
+  },
+  {
+    "id": "bird_ньюкаслская_болезнь",
+    "species": "bird",
+    "disease": "Ньюкаслская болезнь",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "bird_сингамоз",
+    "species": "bird",
+    "disease": "Сингамоз",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  },
+  {
+    "id": "bird_хеилоспирулез",
+    "species": "bird",
+    "disease": "Хейлоспирулёз",
+    "has_description": true,
+    "has_symptoms": true,
+    "has_treatment": true,
+    "keywords": []
+  }
+]

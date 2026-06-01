@@ -1,0 +1,63 @@
+services:
+  # PostgreSQL база данных
+  postgres:
+    image: postgres:15
+    container_name: veterinary_postgres
+    environment:
+      POSTGRES_DB: veterinary_bot
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - veterinary_network
+
+  # FastAPI бэкенд
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: veterinary_backend
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://postgres:password@postgres:5432/veterinary_bot
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - DEBUG=True
+      - HOST=0.0.0.0
+      - PORT=8000
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+    volumes:
+      - ./backend:/app
+    networks:
+      - veterinary_network
+    restart: unless-stopped
+
+  # Telegram бот
+  bot:
+    build:
+      context: ./bot
+      dockerfile: Dockerfile
+    container_name: veterinary_bot
+    env_file:
+      - .env
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - API_BASE_URL=http://backend:8000
+    depends_on:
+      - backend
+    volumes:
+      - ./bot:/app
+    networks:
+      - veterinary_network
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+
+networks:
+  veterinary_network:
+    driver: bridge

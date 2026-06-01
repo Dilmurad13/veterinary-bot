@@ -1,0 +1,6 @@
+# Telegram Bot Configuration
+BOT_TOKEN=your_telegram_bot_token_here
+API_BASE_URL=http://localhost:8000
+
+# OpenAI Configuration (опционально)
+OPENAI_API_KEY=your_openai_api_key_here

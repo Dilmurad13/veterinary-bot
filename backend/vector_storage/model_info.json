@@ -1,0 +1,6 @@
+{
+  "model_name": "tfidf",
+  "embedding_dim": 1000,
+  "num_embeddings": 29,
+  "created_at": "C:\\Projects\\diplom\\backend"
+}
